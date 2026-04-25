@@ -1,0 +1,163 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY BACKGROUND (Animated Gradient) */
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+
+    background: linear-gradient(-45deg, #667eea, #764ba2, #43cea2, #ff5e62);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+
+    color: #fff;
+}
+
+/* ANIMATION */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* CENTER LAYOUT */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* GLASS CARD */
+.card {
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* HEADINGS */
+h1, h2 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* SUBTEXT */
+.subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* SELECT */
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin: 10px 0;
+
+    background: rgba(255,255,255,0.9);
+    color: #333;
+}
+
+/* FOOD GRID */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 15px;
+}
+
+/* FOOD CARD */
+.food-item {
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.food-item:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ICON STYLE */
+.icon {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+/* RESULT COLORS */
+.success {
+    color: #00ffae;
+    font-weight: bold;
+}
+
+.danger {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* BADGE */
+.badge {
+    background: rgba(255,255,255,0.25);
+    padding: 6px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* FLOATING ICONS (DECORATIVE) */
+.floating i {
+    position: absolute;
+    opacity: 0.1;
+    font-size: 22px;
+}
+
+.i1 { top: 20px; left: 20px; }
+.i2 { bottom: 30px; right: 30px; }
+.i3 { top: 80px; right: 50px; }
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}

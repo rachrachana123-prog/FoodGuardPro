@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FoodGuardPro | Test Result</title>
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Animated background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(-45deg, #36d1dc, #5b86e5, #ff9966, #ff5e62);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+    color: white;
+}
+
+@keyframes bgMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Card */
+.card {
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    text-align: center;
+    position: relative;
+}
+
+/* Floating icons */
+.floating i {
+    position: absolute;
+    opacity: 0.15;
+    font-size: 22px;
+}
+
+.i1 { top: 10px; left: 15px; }
+.i2 { bottom: 10px; right: 20px; }
+.i3 { top: 60px; right: 10px; }
+
+/* Heading */
+h1 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* Select box */
+.select-box {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+
+    background: rgba(255,255,255,0.85);
+    color: black;
+    cursor: pointer;
+}
+
+/* Button */
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* Icons label */
+.label {
+    margin-top: 15px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- Floating icons -->
+    <div class="floating">
+        <i class="fas fa-vial i1"></i>
+        <i class="fas fa-flask i2"></i>
+        <i class="fas fa-microscope i3"></i>
+    </div>
+
+    <h1><i class="fas fa-clipboard-check"></i> Test Result</h1>
+
+    <p class="subtitle">
+        Select what you observed during the test
+    </p>
+
+    <form method="POST">
+
+        <select name="result" class="select-box">
+            <option value="changed">🎨 Color Change</option>
+            <option value="foam">🫧 Foam Formation</option>
+            <option value="dissolves">💧 Dissolves</option>
+            <option value="reaction">⚗️ Chemical Reaction</option>
+            <option value="spreads">🟡 Spreads on Surface</option>
+            <option value="sinks">⬇️ Sinks</option>
+            <option value="residue">🧂 Residue Left</option>
+            <option value="nochange">✅ No Change</option>
+            <option value="settles">📉 Settles Down</option>
+            <option value="floats">⬆️ Floats</option>
+        </select>
+
+        <div class="label">
+            💡 Tip: Choose the closest observation for accurate detection
+        </div>
+
+        <button type="submit">
+            Check Result <i class="fas fa-arrow-right"></i>
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

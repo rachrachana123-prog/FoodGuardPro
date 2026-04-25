@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FoodGuardPro | Select Food</title>
+
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #43cea2, #185a9d, #ff9966, #ff5e62);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+    color: white;
+    text-align: center;
+}
+
+@keyframes bgMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Heading */
+h1 {
+    padding-top: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* Grid */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Card */
+.card {
+    padding: 25px;
+    border-radius: 20px;
+    cursor: pointer;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Icon */
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Label */
+.label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Floating icons */
+.floating i {
+    position: absolute;
+    opacity: 0.1;
+    font-size: 25px;
+}
+
+.i1 { top: 20px; left: 20px; }
+.i2 { bottom: 30px; right: 30px; }
+.i3 { top: 100px; right: 50px; }
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Floating icons -->
+<div class="floating">
+    <i class="fas fa-apple-alt i1"></i>
+    <i class="fas fa-lemon i2"></i>
+    <i class="fas fa-carrot i3"></i>
+</div>
+
+<h1><i class="fas fa-bowl-food"></i> Select Food Item</h1>
+<p class="subtitle">Choose the food to test for adulteration</p>
+
+<div class="container">
+
+<div class="card" onclick="go('milk')">
+    <div class="icon">🥛</div>
+    <div class="label">Milk</div>
+</div>
+
+<div class="card" onclick="go('turmeric')">
+    <div class="icon">🟡</div>
+    <div class="label">Turmeric</div>
+</div>
+
+<div class="card" onclick="go('honey')">
+    <div class="icon">🍯</div>
+    <div class="label">Honey</div>
+</div>
+
+<div class="card" onclick="go('salt')">
+    <div class="icon">🧂</div>
+    <div class="label">Salt</div>
+</div>
+
+<div class="card" onclick="go('sugar')">
+    <div class="icon">🍬</div>
+    <div class="label">Sugar</div>
+</div>
+
+<div class="card" onclick="go('coffee')">
+    <div class="icon">☕</div>
+    <div class="label">Coffee</div>
+</div>
+
+<div class="card" onclick="go('tea')">
+    <div class="icon">🍵</div>
+    <div class="label">Tea</div>
+</div>
+
+<div class="card" onclick="go('ghee')">
+    <div class="icon">🧈</div>
+    <div class="label">Ghee</div>
+</div>
+
+<div class="card" onclick="go('chilli')">
+    <div class="icon">🌶️</div>
+    <div class="label">Chilli</div>
+</div>
+
+</div>
+
+<script>
+function go(food){
+    window.location.href = "/test/" + food;
+}
+</script>
+
+</body>
+</html>
